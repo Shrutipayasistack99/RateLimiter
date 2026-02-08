@@ -1,0 +1,61 @@
+# Build folders
+/build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+install_manifest.txt
+
+# Executables
+*.exe
+*.out
+*.app
+rate_limiter_demo
+rate_limiter_tests
+
+# Compiled Object files
+*.o
+*.obj
+*.lo
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Dependency directories
+.deps/
+libs/
+bin/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# MacOS specific
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Coverage files
+*.gcno
+*.gcda
+*.gcov
+
+# Clang / tooling files
+.clangd/
+compile_commands.json
+.cache/
+
+# Test artifacts
+Testing/
+CTestTestfile.cmake
